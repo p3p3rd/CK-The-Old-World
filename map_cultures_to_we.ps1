@@ -1,4 +1,4 @@
-# Mapeo de culturas wh_culture_X (antes lemur) a culturas we_* funcionales de 3834419159
+# Mapeo de culturas wh_culture_X (antes lemur) a culturas we_* funcionales del mod
 # y reemplazo de todas las referencias en el mod principal
 
 $ErrorActionPreference = "Continue"
