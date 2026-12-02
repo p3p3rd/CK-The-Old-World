@@ -1,4 +1,4 @@
-﻿# Rasgos de regalia heredados del sistema low poly. Sin efectos ni retratos:
+﻿# Rasgos de regalÃ­a heredados del sistema low poly. Sin efectos ni retratos:
 # los retratos usan el sistema vanilla de CK3.
 
 we_lp_ainu_regalia = {
@@ -1032,5 +1032,4 @@ we_lp_wood_elf_regalia = {
 	ai_sociability = 0
 	ai_vengefulness = 0
 }
-
 

@@ -54,6 +54,7 @@ try {
     # 3) Desactivar arte low poly (mantiene los archivos por si se quiere revertir)
     $renames = @(
         @("common\genes\zz_we_racial_genes.txt", "common\genes\zz_we_racial_genes.txt.disabled"),
+        @("common\ethnicities\zz_we_racial_ethnicities.txt", "common\ethnicities\zz_we_racial_ethnicities.txt.disabled"),
         @("gfx\portraits\portrait_modifiers\zz_we_racial_appearance.txt", "gfx\portraits\portrait_modifiers\zz_we_racial_appearance.txt.disabled"),
         @("gfx\portraits\accessories\zz_we_low_poly.txt", "gfx\portraits\accessories\zz_we_low_poly.txt.disabled"),
         @("gfx\portraits\accessories\zz_we_low_poly_females.txt", "gfx\portraits\accessories\zz_we_low_poly_females.txt.disabled"),

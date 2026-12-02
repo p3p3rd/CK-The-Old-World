@@ -21,7 +21,7 @@
 | `gfx/portraits/portrait_modifiers/zz_we_racial_appearance.txt` | desactivado |
 | `gfx/portraits/accessories/zz_we_low_poly*.txt` | desactivados |
 | `gfx/models/portraits/we_low_poly/` | desactivado |
-| `common/ethnicities/zz_we_racial_ethnicities.txt` | sin uso (definiciones de etnias low poly) |
+| `common/ethnicities/zz_we_racial_ethnicities.txt.disabled` | desactivado (definiciones de etnias low poly) |
 | `common/ethnicities/00_lemur_ethnicities.txt` | desactivado (templates inexistentes) |
 | `common/ethnicities/zz_ckow_vanilla_ethnicities.txt` | activo: 264 culturas -> plantillas vanilla |
 | `gfx/portraits/portrait_modifiers/zz_we_trait_appearance.txt` | vacío (solo grupo base) |
